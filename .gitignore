@@ -1,0 +1,43 @@
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files (may contain secrets)
+.env
+.env.*
+config.json
+
+# Build output
+dist/
+build/
+coverage/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE/editor directories
+.vscode/
+.idea/
+
+# Database files
+*.sqlite
+*.sqlite3
+
+# Misc
+.cache/
+*.tgz
+
+# Local runtime files
+pids/
+*.pid
+*.seed
+
+# Optional: keep a sample config in the repo instead of real credentials
+# config.example.json
